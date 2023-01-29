@@ -1,0 +1,2 @@
+# Welcome to the P4U2 Training Mode Recording Input Parser wiki!
+In here, you'll be able to find out how to use the application and the logic in sorting Persona 4 Arena Ultimax's(=>2.0) training mode recording input data.
