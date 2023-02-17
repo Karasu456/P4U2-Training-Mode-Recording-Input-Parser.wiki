@@ -29,6 +29,6 @@ When looking at the hexadecimal values, the recording starts **14 units** after 
 | AD | 90 |
 | BD - Reversal | A0 |
 | CD - Throw | C0 |
-| BCD - Burst | D0 |
+| ACD - Burst | D0 |
 
 ![image](https://user-images.githubusercontent.com/99434390/215360627-1cc492e4-750c-424d-9098-42c197408168.png)
