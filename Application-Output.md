@@ -4,8 +4,8 @@ This tool outputs its readable input data per the settings selected on the left 
 
 | Recording Output Setting | Description |
 | ------------- | ------------- |
-| Recording Direction - Facing Right? | This is to be checked for training mode recordings setting the recording as facing right. |
-| Recording Direction - Facing Left? | This is to be checked for training mode recordings setting the recording as facing left. |
-| Output Mode - Enemy Dummy Input | This is to convert the training mode recording to be an enemy dummy input in the combo trial editor. |
-| Output Mode - Demonstration Input | This is to convert the training mode recording to be the player demonstration input in the combo trial editor. |
-| Generate Text File(s)? | This toggle is to used to create text files in the output directory with the selected recording, the recording direction, the output mode, and date/time of the recording(s) parsed. |
+| Initial Recording Direction - Facing Right(->) | This is to be checked to set the training mode recorded from a facing right position. |
+| Initial Recording Direction - Facing Left(<-) | This is to be checked to set the training mode recorded from a facing left position. |
+| Desired Output Direction - Facing Right(->) | This is to adjust the recorded input to reflect a facing right position. |
+| Desired Output Direction - Facing Left(<-) | This is to adjust the recorded input to reflect a facing left position. |
+| Generate Text File(s)? | This toggle is to used to create text files in the output directory with the selected recording, the recording direction(even if adjusted), and date/time of the recording(s) parsed. |
