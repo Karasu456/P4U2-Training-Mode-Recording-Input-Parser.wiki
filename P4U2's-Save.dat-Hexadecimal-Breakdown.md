@@ -33,6 +33,6 @@ When looking at the hexadecimal values, the recording starts **14 units** after 
 | ACD - Burst | D0 |
 | BCD - Unused? | E0 |
 | ABCD - One More Cancel | F0 |
-| "-" - Empty Input | 00 |
+| " " - Empty Input | 00 |
 
 ![image](https://user-images.githubusercontent.com/99434390/215360627-1cc492e4-750c-424d-9098-42c197408168.png)
