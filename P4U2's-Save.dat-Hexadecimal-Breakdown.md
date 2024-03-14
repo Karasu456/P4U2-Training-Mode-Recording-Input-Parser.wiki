@@ -20,15 +20,19 @@ When looking at the hexadecimal values, the recording starts **14 units** after 
 | ------------- | ------------- |
 | A | 10 |
 | B | 20 |
-| AB - All Out Attack | 30 |
 | C | 40 |
-| AC - Evasive Action | 50 |
-| BC | 60 |
-| ABC - One More Cancel | 70 |
 | D | 80 |
-| AD | 90 |
+| AB - All Out Attack | 30 |
+| AC - Evasive Action | 50 |
+| BC - Unused? | 60 |
+| AD - Unused? | 90 |
 | BD - Reversal | A0 |
 | CD - Throw | C0 |
+| ABC - One More Cancel | 70 |
+| ABD - Unused? | B0 |
 | ACD - Burst | D0 |
+| BCD - Unused? | E0 |
+| ABCD - One More Cancel | F0 |
+| "-" - Empty Input | 00 |
 
 ![image](https://user-images.githubusercontent.com/99434390/215360627-1cc492e4-750c-424d-9098-42c197408168.png)
