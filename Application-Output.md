@@ -4,8 +4,8 @@ This tool outputs its readable input data per the settings selected on the left 
 
 | Recording Output Setting | Description |
 | ------------- | ------------- |
-| Initial Recording Direction - Facing Right(->) | This is to be checked to set the training mode recorded from a facing right position. |
-| Initial Recording Direction - Facing Left(<-) | This is to be checked to set the training mode recorded from a facing left position. |
+| Initial Recording Direction - Facing Right(->) | This is to be checked to set the training mode recording from a facing right position. |
+| Initial Recording Direction - Facing Left(<-) | This is to be checked to set the training mode recording from a facing left position. |
 | Desired Output Direction - Facing Right(->) | This is to adjust the recorded input to reflect a facing right position. |
 | Desired Output Direction - Facing Left(<-) | This is to adjust the recorded input to reflect a facing left position. |
 | Generate Text File(s)? | This toggle is to used to create text files in the output directory with the selected recording, the recording direction(even if adjusted), and date/time of the recording(s) parsed. |
